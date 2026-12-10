@@ -12,6 +12,14 @@ const App = () => {
   const changeTheme = () => {
     const isDark = document.documentElement.classList.toggle('dark');
     setDark(isDark);
+
+    const themeColour = document.querySelector('meta[name="theme-color"]');
+
+    if (isDark) {
+      themeColour?.setAttribute("content", "#3f3f46");
+    } else {
+      themeColour?.setAttribute("content", "#FFFFFF");
+    }
   };
 
   const chevron = "px-4 text-sm text-cyan-500 dark:text-cyan-300";
@@ -23,8 +31,8 @@ const App = () => {
 
   return (
     <>
-      <div className='min-h-dvh max-w-5xl p-5 lg:mx-auto dark:bg-zinc-700'>
-        <div className="max-w-5xl">
+      <div className='min-h-dvh bg-white dark:bg-zinc-700 transition-colors duration-300'>
+        <div className="mx-auto max-w-5xl p-5">
           
           <aside className='relative flex flex-col md:flex-row mb-4'>
             <div className='flex-1 m-2 md:my-10 text-center items-center font-semibold text-4xl sm:text-6xl md:text-5xl text-indigo-500 dark:text-indigo-200'>
@@ -322,8 +330,6 @@ const App = () => {
           </main>
 
         </div>
-
-
       </div>
     </>
   )
