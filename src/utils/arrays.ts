@@ -38,15 +38,15 @@ export const interestingJobs = [
 ];
 
 export const websites = [
+  { name: 'Portfolio', url: 'https://awesome-portfolio-two.netlify.app/' },
   { name: 'Weather Window', url: 'https://theweatherwindow.netlify.app/' },
-  { name: 'Crypto Dashboard / Tracker', url: 'https://aegiscrypto.netlify.app/' },
-  { name: 'HelpMe-Car', url: 'https://helpme-car.herokuapp.com/' },
-  { name: 'Awesome Portfolio', url: 'https://awesome-portfolio-two.netlify.app/' },
-  { name: 'Aegis-Aether-Cyber-HUD', url: 'https://github.com/usernameistai/Aegis-Aether-Cyber-HUD/releases/tag/v2.1.0' },
+  { name: 'Crypto Dashboard', url: 'https://aegiscrypto.netlify.app/' },
   { name: 'PeakyBlogger', url: 'https://peakyblogger-d362176b187f.herokuapp.com/' },
+  { name: 'HelpMe-Car', url: 'https://helpme-car.herokuapp.com/' },
+  { name: 'Aegis Helper HUD', url: 'https://github.com/usernameistai/Aegis-Aether-Cyber-HUD/releases/tag/v2.1.0' },
   { name: 'D3 Chloropleth Map USA', url: 'https://fcc-choropleth-map.onrender.com/' },
-  { name: 'Butt Scratcher', url: 'https://butt-scratcher.netlify.app/' },
   { name: 'David BP Health Tacker', url: 'https://david-bp-health.netlify.app/' },
+  { name: 'Butt Scratcher', url: 'https://butt-scratcher.netlify.app/' },
 ];
 
 export const programmingSkills = [
